@@ -27,9 +27,9 @@ public class Transporte {
     if (combustible < 0) {
       this.combustible = 0;
     } else if (combustible > 100) {
-      this.combustible += 100;
+      this.combustible = 100;
     } else {
-      this.combustible += combustible;
+      this.combustible = combustible;
     }
   }
 

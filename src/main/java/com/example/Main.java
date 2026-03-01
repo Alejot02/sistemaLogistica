@@ -13,9 +13,9 @@ public class Main {
 
         ArrayList<Transporte> transportes = new ArrayList<>();
 
-        transportes.add(new CamionDeReparto("CAM-01", 100, 5000, true));
-        transportes.add(new CamionDeReparto("CAM-02", 80, 6000, false));
-        transportes.add(new CamionDeReparto("CAM-03", 60, 7000, true));
+        transportes.add(camion);
+        transportes.add(buque);
+
 
         for (int i = 0; i < transportes.size(); i++) {
             transportes.get(i).viajar(100);

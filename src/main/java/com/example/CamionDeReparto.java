@@ -12,7 +12,7 @@ public class CamionDeReparto extends Transporte {
   public void viajar(int distancia) {
     if (this.tieneRefrigeracion) {
       double consumo = distancia / 10;
-      this.restarCombustible(consumo * 2);
+      this.setCombustible(consumo * 2);
 
       System.out.println("Al viajar " + distancia + "km se ha consumido " + (distancia / 10) * 2 + " de combustible con refrigeración");
     } else {
